@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  doctors-ai:
+    image: doctors-ai-image
+    build:
+      context: ./doctors-ai
+    ports:
+      - '5000:5000'
+
+  lawyers-ai:
+    image: lawyers-ai-image
+    build:
+      context: ./lawyers-ai
+    ports:
+      - '5001:5000'
+
+  realestate-ai:
+    image: realestate-ai-image
+    build:
+      context: ./realestate-ai
+    ports:
+      - '5002:5000'
+
+  shops-ai:
+    image: shops-ai-image
+    build:
+      context: ./shops-ai
+    ports:
+      - '5003:5000'
