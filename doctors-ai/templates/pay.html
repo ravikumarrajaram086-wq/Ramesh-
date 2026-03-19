@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Pay - Shakti AI</title>
+  <style>body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial;padding:24px;background:#fff;color:#111}img.qr{width:220px;height:220px;border:1px solid #ddd}</style>
+</head>
+<body>
+  <h1>Pay Shakti AI</h1>
+  <p>UPI VPA: <strong>{{ upi_vpa }}</strong></p>
+  <p>
+    <a href="{{ gpay_intent }}" target="_blank">Open in Google Pay</a>
+  </p>
+  <p>
+    <img class="qr" src="{{ url_for('qr') }}" alt="UPI QR code">
+  </p>
+  <p>
+    <a href="{{ wa_link }}" target="_blank">Contact via WhatsApp</a>
+  </p>
+  <p><a href="/">Back</a></p>
+</body>
+</html>
